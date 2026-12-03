@@ -2,38 +2,45 @@
   "host": "embed",
   "streams": [
     {
-      "label": "LAKERS",
-      "channel": "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600332lal1000461nop/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=e599bef3-5ed8-2975-daec-b2c35a2abfbc",
+      "label": "NBA TV",
+      "channel": "https://lpnba.akamaized.net/vsg/41w4xT3G6Cfuvaj0uOvSYYGHhjqZUC4-K_8-Cend6zmYs=2klB/live-pz/p/hls-wvpr/g0022600335min1000390lac/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=15c60c39-daa5-4c09-733c-69780606595f",
       "keys": {
-        "4cc565c5420fdc7b6013456df6bb0c5d": "475d6a1bb2c7e97258189682056a5fdd"
+        "baf5b4becfbbb54930464fee144a8c29": "d9f6158e950731f676df8561c8516587"
       }
     },
     {
-      "label": "LAKERS (STUDIO)",
-      "channel": "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600332lal1000800nop/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=d774b074-4955-8aec-1bf6-210b7f79245b",
+      "label": "TIMBERWOLVES",
+      "channel": "https://lpnba.akamaized.net/vsg/41AF4yWNsihQGu6QRxqSkiaBq3TeQel_hFLTI0oIYfShI=1u8A/live-pz/p/hls-wvpr/g0022600335min1000465lac/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=1125762e-2b55-46f6-aec3-2129d56b70a1",
       "keys": {
-        "f8b1740bbebaccffb1bbf864c2af95c5": "4db61dec05af70fe0584d1299819761b"
+        "70bb4c9e10b2207e1b04b654bc4ce985": "2e8732b3fdcb6b1724bb8f6aea1a0933"
       }
     },
     {
-      "label": "PELICANS",
-      "channel": "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600332lal1000466nop/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=cd18869b-dc7d-ac96-6016-d9c0a583e071",
+      "label": "CLIPPERS",
+      "channel": "https://lpnba.akamaized.net/vsg/41-ZqQfvLDIR6h_ev-Ley-mUWMMhw37jHkVxt3u-5jrnA=Y2_i/live-pz/p/hls-wvpr/g0022600335min1000460lac/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=d5c7015c-4220-ce85-246c-c167949bede5",
       "keys": {
-        "8c0d876e5b385b7988f507e945cc7b5a": "945413a5c2739f477be3af0104f12636"
+        "580a604c477612a62c878efab33317af": "37f0163929beb60341f3587bea73d59b"
       }
     },
     {
-      "label": "PELICANS (STUDIO)",
-      "channel": "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600332lal1000805nop/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=161de7ca-512a-8e29-0541-6084e872ff78",
+      "label": "CLIPPERS (STUDIO)",
+      "channel": "https://lpnba.akamaized.net/vsg/41KrBMIbW5CTY5FQgilS5Tei5huMtoquOKr8Fjuhnq2U4=30th/live-pz/p/hls-wvpr/g0022600335min1000799lac/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=5e6d4f0e-a2e2-37e7-0fff-97e61b97a96d",
       "keys": {
-        "0d217bb23956842c22f8af0b348aae0e": "98fa66d7b7c36fe72d7108a5aac1dde9"
+        "02d1592fe9dfedee5e436c665b1bdde8": "598770de9eb92b8e6bbb67dae123a477"
+      }
+    },
+    {
+      "label": "TIMBERWOLVES (STUDIO)",
+      "channel": "https://lpnba.akamaized.net/vsg/41VU-UrCuCVv46rtsT3deNeC_bG8-stU9kpoPSnhqF03M=dXYy/live-pz/p/hls-wvpr/g0022600335min1000804lac/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=4e7f25e2-5207-d82c-fff2-a9c7ae539007",
+      "keys": {
+        "0b17de6279e501e80e9cfc982e3c623a": "70800948a960884811331199fa5b900a"
       }
     },
     {
       "label": "MOBILE",
-      "channel": "https://lpnba.akamaized.net/live-pz/p/hls-wvpr/g0022600332lal1000444nop/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=93aa23ee-3d09-39a3-80dc-325c3270e91f",
+      "channel": "https://lpnba.akamaized.net/vsg/41ZoXXjbxCT-ODwCetKayzBS8D8kcMuR32dHBzs7QZG-I=TXG7/live-pz/p/hls-wvpr/g0022600335min1000444lac/index.m3u8?start=2026-12-02T15%3A44%3A00.000Z&end=END&addUserInfo=1&State=GP&PostalCode=&Zip=&LatLongRadius=&ISO3166=&ads=mr&csid=nba.com_live_nba-tv_web&afid=&prof=%3Anba_web_video&pcaid=nba-tv_live_default_asset&mcaid=&bo=no&_fw_vcid2=&_fw_gdpr=1&_fw_gdpr_consent=&_fw_us_privacy=1---&_fw_is_lat=0&_is_lat=0&_fw_ae=&_fw_h_user_agent=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F106.0.0.0%2520Safari%252F537.36&dai-debug=false&sessionId=20f500e2-f1c6-7efe-1caf-0f9b433cd72d",
       "keys": {
-        "b1124d75650fc478268d4d2dc4d12bc1": "f742e130feaef041ff2b4a1fefe32b54"
+        "30615cdd72233e65cb963fae93837e4e": "646ea66d15c083437f002f2487f39b48"
       }
     }
   ]
